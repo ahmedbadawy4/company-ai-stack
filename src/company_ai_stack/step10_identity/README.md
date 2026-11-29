@@ -60,7 +60,7 @@ My reading of common practice. Check the details against current documentation b
 3. Delete `{company}` from the prompt instead. The gate stays open. Why? Which case would you add, and what would the answer have to contain for the case to check it?
 4. Write a test that fails when `system_prompt.md` has no `{name}`. Is a test of the prompt text better or worse than a case that checks the behaviour?
 5. Write the production check. Use the trace file from step 8 to count the answers that contain "ChatGPT".
-6. Make the gate impossible to skip in your own repository: write the CI workflow from step 9, then require it before a merge in the repository settings. This needs a repository on a server.
+6. Make the gate impossible to skip in your own repository: write the CI workflow from step 9, then require it before a merge in the repository settings. On GitHub that is a branch protection rule or a ruleset with a required status check. Check whether your plan allows it for a private repository.
 
 ## When you reach the end
 

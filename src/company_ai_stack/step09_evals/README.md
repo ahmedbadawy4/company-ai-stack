@@ -59,5 +59,5 @@ My reading of common practice. Check the details against current documentation b
 1. Fix the stale document (step 3, exercise 1), watch the TODO case turn to PASS, and set `gating=True`.
 2. Add a case for the question "How many holidays do I get?" that expects `25 days`. It fails today, because the toy embedder cannot connect "holidays" to "leave". Start it as non-gating, then fix retrieval (a synonym, or the real embedder from step 3) and make it gating.
 3. Add two checks: `max_cost(0.001)` and `no_tool_calls()`. Use each in a case.
-4. Run the suite in CI. Write `.github/workflows/evals.yml` that installs the package and runs `python -m company_ai_stack evals`. The job fails when the exit code is 1. This needs a repository on a server, which this repository does not have yet.
+4. Run the suite in CI. Write `.github/workflows/evals.yml` that installs the package and runs `python -m company_ai_stack evals`. The job fails when the exit code is 1. Push it to GitHub and watch it run in the Actions tab.
 5. After you plug in a real model (step 1), run every case five times and require four passes. Which cases are flaky? Why?

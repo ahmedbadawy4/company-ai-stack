@@ -88,7 +88,7 @@ Items marked **Check** are facts I did not look up again. Read the current docum
 
 - [ ] Read `assistant.py` from top to bottom, then redraw the request path from memory.
 - [ ] Choose the layer you would build first in your company, and write down why.
-- [ ] Put the repository on a server and run the CI there. It has no remote yet.
+- [ ] Add the CI workflow on GitHub (step 9, exercise 4). The repository is there as a private repository and has no workflow yet.
 - [ ] Choose a license. There is none, so all rights are reserved by the author.
 - [ ] Before you publish, check that steps 5 to 8 (access control, guardrails, cost control, logging) do not overlap with work you do for an employer or a client, and check any contract that covers your own projects.
 - [ ] The README says the steps follow a short explainer video. I do not know who made it. If you publish, add its author and a link, or remove that sentence.
@@ -102,4 +102,5 @@ These names and facts come from my own knowledge. I did not check them against c
 - Product names used as examples: pgvector, OpenSearch, vLLM, Open Policy Agent, Cedar, OpenTelemetry, and the OWASP Top 10 for LLM applications.
 - Many providers and open-model servers accept requests in the same chat completions format (`step01_wrapper/real_model.py` relies on this).
 - Provider features for prompt caching and batch work.
+- Whether your GitHub plan lets a private repository require a passing check before a merge (step 10, exercise 6).
 - "What a company does for real" in every step README, and the whole of [how-companies-build-it.md](how-companies-build-it.md), are my reading of common practice. They are not a survey.
