@@ -94,4 +94,4 @@ The sample company, its people, its policies and its salaries are made up.
 
 ## License
 
-No license has been chosen yet. Until one is added, all rights are reserved by the author.
+MIT. See [LICENSE](LICENSE).

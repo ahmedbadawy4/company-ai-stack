@@ -89,7 +89,6 @@ Items marked **Check** are facts I did not look up again. Read the current docum
 - [ ] Read `assistant.py` from top to bottom, then redraw the request path from memory.
 - [ ] Choose the layer you would build first in your company, and write down why.
 - [ ] Add the CI workflow on GitHub (step 9, exercise 4). The repository has no workflow yet.
-- [ ] Choose a license. There is none, so all rights are reserved by the author.
 - [ ] The README says the steps follow a short explainer video. It does not name the author. Add the author and a link if you know them.
 
 ## Facts I did not look up again
