@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="446" viewBox="0 0 1000 446" role="img" aria-labelledby="t d">
+<title id="t">company-ai-stack: ten steps, each a failure you can run and the layer that fixes it</title>
+<desc id="d">Ten cards, one for each step: wrapper, persona, retrieval, tools, access control, guardrails, cost, observability, evals and the identity check. Each card shows what fails and what fixes it.</desc>
+<defs></defs>
+<rect x="0.5" y="0.5" width="999" height="445" rx="18" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
+<text x="36" y="40" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#e6edf3">Ten steps: a failure you can run, then the layer that fixes it</text>
+<text x="36" y="66" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5"><tspan fill="#9da7b3">What a layer is for:</tspan><tspan dx="20" fill="#79c0ff">●</tspan><tspan dx="5" fill="#e6edf3">The model</tspan><tspan dx="20" fill="#3fb950">●</tspan><tspan dx="5" fill="#e6edf3">Grounded</tspan><tspan dx="20" fill="#ff7b72">●</tspan><tspan dx="5" fill="#e6edf3">Secure</tspan><tspan dx="20" fill="#e3b341">●</tspan><tspan dx="5" fill="#e6edf3">Cost-efficient</tspan><tspan dx="20" fill="#bc8cff">●</tspan><tspan dx="5" fill="#e6edf3">Observable and tested</tspan></text>
+<rect x="36" y="86" width="176" height="150" rx="12" fill="#202c38" stroke="#79c0ff" stroke-width="1.4"/>
+<circle cx="60" cy="110" r="12" fill="#79c0ff"/>
+<text x="60" y="114.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#0d1117" text-anchor="middle">1</text>
+<text x="80" y="115" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#e6edf3">Wrapper</text>
+<text x="50" y="142" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#9da7b3" letter-spacing="1">FAILS</text>
+<text x="50" y="159" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#e6edf3">A bare API call knows</text>
+<text x="50" y="174" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#e6edf3">nothing of the company.</text>
+<text x="50" y="194" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#79c0ff" letter-spacing="1">FIX</text>
+<text x="50" y="211" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#e6edf3">A small Model</text>
+<text x="50" y="226" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#e6edf3">interface to build on</text>
+<rect x="224" y="86" width="176" height="150" rx="12" fill="#1a2b27" stroke="#3fb950" stroke-width="1.4"/>
+<circle cx="248" cy="110" r="12" fill="#3fb950"/>
+<text x="248" y="114.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#0d1117" text-anchor="middle">2</text>
+<text x="268" y="115" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#e6edf3">Persona</text>
+<text x="238" y="142" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#9da7b3" letter-spacing="1">FAILS</text>
+<text x="238" y="159" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#e6edf3">Says it is ChatGPT.</text>
+<text x="238" y="194" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#3fb950" letter-spacing="1">FIX</text>
+<text x="238" y="211" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#e6edf3">A system prompt:</text>
+<text x="238" y="226" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#e6edf3">name, role, tone</text>
+<rect x="412" y="86" width="176" height="150" rx="12" fill="#1a2b27" stroke="#3fb950" stroke-width="1.4"/>
+<circle cx="436" cy="110" r="12" fill="#3fb950"/>
+<text x="436" y="114.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#0d1117" text-anchor="middle">3</text>
+<text x="456" y="115" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#e6edf3">Retrieval</text>
+<text x="426" y="142" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#9da7b3" letter-spacing="1">FAILS</text>
+<text x="426" y="159" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#e6edf3">Invents 30 leave days.</text>
+<text x="426" y="174" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#e6edf3">The policy says 25.</text>
+<text x="426" y="194" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#3fb950" letter-spacing="1">FIX</text>
+<text x="426" y="211" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#e6edf3">Answers from company</text>
+<text x="426" y="226" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#e6edf3">docs, cites the source</text>
+<rect x="600" y="86" width="176" height="150" rx="12" fill="#1a2b27" stroke="#3fb950" stroke-width="1.4"/>
+<circle cx="624" cy="110" r="12" fill="#3fb950"/>
+<text x="624" y="114.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#0d1117" text-anchor="middle">4</text>
+<text x="644" y="115" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#e6edf3">Tools</text>
+<text x="614" y="142" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#9da7b3" letter-spacing="1">FAILS</text>
+<text x="614" y="159" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#e6edf3">Can talk, cannot act:</text>
+<text x="614" y="174" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#e6edf3">no leave, no tickets</text>
+<text x="614" y="194" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#3fb950" letter-spacing="1">FIX</text>
+<text x="614" y="211" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#e6edf3">HR, Jira and Slack</text>
+<text x="614" y="226" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#e6edf3">tool servers</text>
+<rect x="788" y="86" width="176" height="150" rx="12" fill="#2d252a" stroke="#ff7b72" stroke-width="1.4"/>
+<circle cx="812" cy="110" r="12" fill="#ff7b72"/>
+<text x="812" y="114.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#0d1117" text-anchor="middle">5</text>
+<text x="832" y="115" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#e6edf3">Access control</text>
+<text x="802" y="142" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#9da7b3" letter-spacing="1">FAILS</text>
+<text x="802" y="159" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#e6edf3">An intern reads the</text>
+<text x="802" y="174" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#e6edf3">CEO salary.</text>
+<text x="802" y="194" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#ff7b72" letter-spacing="1">FIX</text>
+<text x="802" y="211" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#e6edf3">The person's identity</text>
+<text x="802" y="226" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#e6edf3">on every call</text>
+<rect x="36" y="250" width="176" height="150" rx="12" fill="#2d252a" stroke="#ff7b72" stroke-width="1.4"/>
+<circle cx="60" cy="274" r="12" fill="#ff7b72"/>
+<text x="60" y="278.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#0d1117" text-anchor="middle">6</text>
+<text x="80" y="279" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#e6edf3">Guardrails</text>
+<text x="50" y="306" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#9da7b3" letter-spacing="1">FAILS</text>
+<text x="50" y="323" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#e6edf3">A reworded injection</text>
+<text x="50" y="338" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#e6edf3">gets past a filter.</text>
+<text x="50" y="358" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#ff7b72" letter-spacing="1">FIX</text>
+<text x="50" y="375" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#e6edf3">Layers: input, tool</text>
+<text x="50" y="390" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#e6edf3">and output checks</text>
+<rect x="224" y="250" width="176" height="150" rx="12" fill="#2a2a25" stroke="#e3b341" stroke-width="1.4"/>
+<circle cx="248" cy="274" r="12" fill="#e3b341"/>
+<text x="248" y="278.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#0d1117" text-anchor="middle">7</text>
+<text x="268" y="279" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#e6edf3">Cost</text>
+<text x="238" y="306" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#9da7b3" letter-spacing="1">FAILS</text>
+<text x="238" y="323" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#e6edf3">10,000 hellos make</text>
+<text x="238" y="338" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#e6edf3">10,000 model calls.</text>
+<text x="238" y="358" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#e3b341" letter-spacing="1">FIX</text>
+<text x="238" y="375" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#e6edf3">Cache, router and</text>
+<text x="238" y="390" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#e6edf3">cost meter</text>
+<rect x="412" y="250" width="176" height="150" rx="12" fill="#272638" stroke="#bc8cff" stroke-width="1.4"/>
+<circle cx="436" cy="274" r="12" fill="#bc8cff"/>
+<text x="436" y="278.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#0d1117" text-anchor="middle">8</text>
+<text x="456" y="279" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#e6edf3">Observability</text>
+<text x="426" y="306" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#9da7b3" letter-spacing="1">FAILS</text>
+<text x="426" y="323" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#e6edf3">No way to see why</text>
+<text x="426" y="338" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#e6edf3">an answer was wrong.</text>
+<text x="426" y="358" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#bc8cff" letter-spacing="1">FIX</text>
+<text x="426" y="375" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#e6edf3">Traces and prompt logs</text>
+<text x="426" y="390" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#e6edf3">for every request</text>
+<rect x="600" y="250" width="176" height="150" rx="12" fill="#272638" stroke="#bc8cff" stroke-width="1.4"/>
+<circle cx="624" cy="274" r="12" fill="#bc8cff"/>
+<text x="624" y="278.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#0d1117" text-anchor="middle">9</text>
+<text x="644" y="279" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#e6edf3">Evals</text>
+<text x="614" y="306" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#9da7b3" letter-spacing="1">FAILS</text>
+<text x="614" y="323" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#e6edf3">Any change can break</text>
+<text x="614" y="338" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#e6edf3">something unnoticed.</text>
+<text x="614" y="358" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#bc8cff" letter-spacing="1">FIX</text>
+<text x="614" y="375" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#e6edf3">Eval cases and a</text>
+<text x="614" y="390" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#e6edf3">release gate</text>
+<rect x="788" y="250" width="176" height="150" rx="12" fill="#272638" stroke="#bc8cff" stroke-width="1.4"/>
+<circle cx="812" cy="274" r="12" fill="#bc8cff"/>
+<text x="812" y="278.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#0d1117" text-anchor="middle">10</text>
+<text x="832" y="279" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#e6edf3">Identity check</text>
+<text x="802" y="306" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#9da7b3" letter-spacing="1">FAILS</text>
+<text x="802" y="323" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#e6edf3">A shorter prompt makes</text>
+<text x="802" y="338" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#e6edf3">it say ChatGPT again.</text>
+<text x="802" y="358" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#bc8cff" letter-spacing="1">FIX</text>
+<text x="802" y="375" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#e6edf3">A closed gate blocks</text>
+<text x="802" y="390" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#e6edf3">the release</text>
+<text x="36" y="430" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5"><tspan fill="#9da7b3">Run any step:</tspan><tspan dx="8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" fill="#e6edf3">python -m company_ai_stack demo N</tspan></text>
+</svg>

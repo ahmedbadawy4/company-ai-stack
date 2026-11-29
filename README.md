@@ -2,6 +2,10 @@
 
 A workbench for learning how a company builds its own AI assistant.
 
+<p align="center"><img src="docs/images/overview.svg" width="100%" alt="How one question moves through company-ai-stack: an input guard, a semantic cache, a model router and retrieval, then the model with tools that run as the person, and an output guard. A blocked question and a cache hit leave early. The person's identity travels with the request, a trace records every step, and an eval suite with a release gate checks every change."></p>
+
+<p align="center"><em>One question through the finished assistant. A blocked question or a cache hit leaves early, the person's identity travels with the request, a trace records every step, and the release gate checks every change.</em></p>
+
 An "own AI" that is only an API call to a provider is easy to build and easy to get wrong. It says it is someone else, invents company policy, shows salaries to interns, can be talked out of its rules, costs a lot for every "hi", and nobody can tell why an answer was wrong. This repository starts from that wrapper and adds one layer per step, until the assistant is grounded, safe, affordable, observable and tested.
 
 Every step has the same shape: a failure you can run, the layer that fixes it, a small working baseline, a note on what a real company runs instead, and exercises for you.
@@ -11,6 +15,8 @@ Every step has the same shape: a failure you can run, the layer that fixes it, a
 The ten steps follow the ten parts of a short explainer video on what a company assistant needs beyond an API call. The code, the sample company and the text are written from scratch.
 
 ## The ten steps
+
+<p align="center"><img src="docs/images/ten-steps.svg" width="100%" alt="Ten cards, one per step. Each pairs a failure you can run with the layer that fixes it: wrapper, persona, retrieval, tools, access control, guardrails, cost, observability, evals and the identity check."></p>
 
 | Step | The question | Folder |
 |---|---|---|

@@ -1,5 +1,9 @@
 # Architecture
 
+<p align="center"><img src="images/overview.svg" width="100%" alt="How one question moves through company-ai-stack: an input guard, a semantic cache, a model router and retrieval, then the model with tools that run as the person, and an output guard. A blocked question and a cache hit leave early. The person's identity travels with the request, a trace records every step, and an eval suite with a release gate checks every change."></p>
+
+The picture shows the whole assistant at a glance. The diagrams below are the detail: the request path, one permission check and the release flow.
+
 ## One request, through every layer
 
 `Assistant.ask` in `src/company_ai_stack/assistant.py` is this picture in code.
