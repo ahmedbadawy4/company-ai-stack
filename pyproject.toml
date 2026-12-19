@@ -8,7 +8,7 @@ version = "0.1.0"
 description = "A learning workbench: build a company AI assistant one layer at a time"
 readme = "README.md"
 requires-python = ">=3.12"
-license = "MIT"
+license = "AGPL-3.0-only"
 license-files = ["LICENSE"]
 authors = [{ name = "Ahmed Badawy" }]
 dependencies = []
